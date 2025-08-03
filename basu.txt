@@ -1,0 +1,22 @@
+def binarysearch(a,key):
+    low=0
+    high=len(a)-1
+    while high<=low:
+        mid=(low+high)//2
+        print(mid)
+        if a[mid]==key:
+            return(mid)
+        if key>a[mid]:
+            high=low-1
+        else:
+            low=high+1
+        return-1
+a=[50,40,30,20,10]
+print("arry of element are",a)
+k=int(input("enter the eliment to search"))
+r=binarysearch(a,k)
+if r==-1:
+    print("search unsuccessful")
+else:
+    print("search successful keyfound at location:")
+
